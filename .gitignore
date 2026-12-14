@@ -1,0 +1,22 @@
+# Data files
+data/raw/
+data/processed/
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
